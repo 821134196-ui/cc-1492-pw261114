@@ -1,0 +1,17 @@
+scenario,policy,crashes,fsync_failures,redelivered,retried_sends,confirmed,final_watermark,violations,passed
+clean,unified,0,0,0,0,84,84,0,True
+clean,adaptive,0,0,0,0,84,84,0,True
+data-fsync-fail,unified,0,1,0,0,84,84,0,True
+data-fsync-fail,adaptive,0,1,0,0,84,84,0,True
+ack-fsync-fail,unified,0,1,0,0,84,84,0,True
+ack-fsync-fail,adaptive,0,1,0,0,84,84,0,True
+both-fsync-fail,unified,0,2,0,0,84,84,0,True
+both-fsync-fail,adaptive,0,2,0,0,84,84,0,True
+crash-data-fsync,unified,1,0,3,1,85,85,0,True
+crash-data-fsync,adaptive,1,0,3,1,85,85,0,True
+crash-ack-fsync,unified,1,0,56,0,84,84,0,True
+crash-ack-fsync,adaptive,1,0,56,0,84,84,0,True
+crash-send-ok,unified,1,0,3,0,84,84,0,True
+crash-send-ok,adaptive,1,0,3,0,84,84,0,True
+crash-barrier-close,unified,1,0,57,1,85,85,0,True
+crash-barrier-close,adaptive,1,0,57,1,85,85,0,True
